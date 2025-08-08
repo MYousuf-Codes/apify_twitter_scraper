@@ -1,0 +1,31 @@
+{
+  "title": "Twitter Hashtag Scraper",
+  "type": "object",
+  "properties": {
+    "hashtag": {
+      "title": "Hashtag or Trend",
+      "type": "string",
+      "description": "Example: #OpenAI",
+      "default": "#OpenAI"
+    },
+    "from_date": {
+      "title": "From Date",
+      "type": "string",
+      "description": "YYYY-MM-DD",
+      "default": "2025-08-01"
+    },
+    "to_date": {
+      "title": "To Date",
+      "type": "string",
+      "description": "YYYY-MM-DD",
+      "default": "2025-08-09"
+    },
+    "limit": {
+      "title": "Tweet Limit",
+      "type": "integer",
+      "description": "Max tweets (blank = all)",
+      "default": 50
+    }
+  },
+  "required": ["hashtag", "from_date", "to_date"]
+}
