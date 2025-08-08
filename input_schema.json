@@ -1,31 +1,34 @@
 {
+  "schemaVersion": 1,
   "title": "Twitter Hashtag Scraper",
+  "description": "Scrape tweets, hashtags, and trends based on user input.",
   "type": "object",
   "properties": {
     "hashtag": {
       "title": "Hashtag or Trend",
       "type": "string",
-      "description": "Example: #OpenAI",
-      "default": "#OpenAI"
+      "description": "The hashtag or trend to scrape (without the # sign).",
+      "editor": "textfield"
     },
-    "from_date": {
+    "date_from": {
       "title": "From Date",
       "type": "string",
-      "description": "YYYY-MM-DD",
-      "default": "2025-08-01"
+      "description": "Start date for scraping (YYYY-MM-DD).",
+      "editor": "textfield"
     },
-    "to_date": {
+    "date_to": {
       "title": "To Date",
       "type": "string",
-      "description": "YYYY-MM-DD",
-      "default": "2025-08-09"
+      "description": "End date for scraping (YYYY-MM-DD).",
+      "editor": "textfield"
     },
     "limit": {
-      "title": "Tweet Limit",
+      "title": "Limit",
       "type": "integer",
-      "description": "Max tweets (blank = all)",
-      "default": 50
+      "description": "Maximum number of tweets to scrape (0 = all).",
+      "minimum": 0,
+      "default": 0
     }
   },
-  "required": ["hashtag", "from_date", "to_date"]
+  "required": ["hashtag", "date_from", "date_to"]
 }
